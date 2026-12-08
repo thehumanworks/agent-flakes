@@ -82,7 +82,7 @@ Manager mechanics, and keep this flake self-contained: no fnox, no paths under
 nix fmt
 nix flake check --no-build --all-systems   # every system still evaluates
 nix build .#claude .#pi .#codex            # builds what changed
-nix run .#codex -- mcp list                # codex: shows the overrides took effect
+nix run .#codex -- mcp list                # codex: a bad -c override errors here
 nix run .#pi -- --help                     # pi: extensions load (errors print here)
 ```
 
