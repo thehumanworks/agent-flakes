@@ -1,0 +1,8 @@
+.env*
+.DS_Store
+node_modules
+.venv
+__pycache__
+venv
+.ruff-cache
+result
